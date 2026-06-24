@@ -1,4 +1,5 @@
-import { createContext, useContext, useState, ReactNode } from "react";
+import { createContext, useContext, useState } from "react";
+import type { ReactNode } from "react";
 import type { Product, CartItem } from "../types";
 
 // Context mein kya kya functions/data available honge — TypeScript ko batana zaroori hai
