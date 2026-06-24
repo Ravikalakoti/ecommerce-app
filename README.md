@@ -1,4 +1,4 @@
-# RaviEasy — React + TypeScript E-Commerce App
+# RaviFy — React + TypeScript E-Commerce App
 
 A full-featured e-commerce frontend built with **React**, **TypeScript**, and **Material UI**, using [FakeStoreAPI](https://fakestoreapi.com) for product data. Includes product browsing, search/filter, cart management, checkout, order history, and login-protected routes.
 
